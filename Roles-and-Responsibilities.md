@@ -1,4 +1,4 @@
-Here are a list of key delivery roles that are part of the account. Each role should focus their communications with the appropriate Disney counterpart as [outlined in this mapping.](https://github.com/RCGGS/FY18/wiki/RCG---Disney-Mapping). 
+Here are a list of key delivery roles that are part of the account. Each role should focus their communications with the appropriate Disney counterpart as [outlined in this mapping.](https://github.com/RCGGS/FY18/wiki/RCG---Disney-Mapping)
 
 ## Group Delivery Leader (GDL)
 This role is the primary point of contact for the Disney Directors and their subordinates. The GDL is responsible for this book of business and ensuring that the projects in this portfolio are running smoothly. Typical responsibilities include:
